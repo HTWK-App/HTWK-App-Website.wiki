@@ -19,7 +19,7 @@
 
 `curl -XGET *base*/info/staff/{cuid}/pic`
 
-### Buildings
+### Buildings - from Scala Buildings Microservice
 * get **all** buildings
 
 `curl -XGET *base*/info/building`
